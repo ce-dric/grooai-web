@@ -3,18 +3,25 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>GrooAI — AI education, automation and applied AI software</title>
-<meta name="description" content="GrooAI (그루에이아이) is an independent AI studio in Daejeon, South Korea. We deliver generative AI and LLM training, workflow automation and custom AI agents, and applied AI software built on real data and documents." />
+<title lang="ko">GrooAI — 생성형 AI·LLM 실무 교육과 업무 자동화, 그리고 데이터와 문서 위에 세운 실용 AI 소프트웨어를 만듭니다.</title>
+<meta name="description" content="생성형 AI·LLM 실무 교육과 업무 자동화, 그리고 데이터와 문서 위에 세운 실용 AI 소프트웨어를 만듭니다. GrooAI (그루에이아이) is an independent AI studio in Daejeon, South Korea." />
 <link rel="canonical" href="https://grooai.dev/" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1b2a'/%3E%3Cpath d='M20 44V20h12a8 8 0 0 1 0 16h-4' fill='none' stroke='%236ee7b7' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='44' cy='42' r='4' fill='%236ee7b7'/%3E%3C/svg%3E" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="GrooAI" />
-<meta property="og:title" content="GrooAI — Practical AI, built and taught" />
-<meta property="og:description" content="Generative AI and LLM training, workflow automation, and applied AI software. Based in Daejeon, South Korea." />
+<meta property="og:title" content="GrooAI — 생성형 AI·LLM 실무 교육과 업무 자동화, 그리고 데이터와 문서 위에 세운 실용 AI 소프트웨어를 만듭니다." />
+<meta property="og:description" content="생성형 AI·LLM 실무 교육과 업무 자동화, 그리고 데이터와 문서 위에 세운 실용 AI 소프트웨어를 만듭니다. GrooAI (그루에이아이) is an independent AI studio in Daejeon, South Korea." />
 <meta property="og:url" content="https://grooai.dev/" />
+<meta property="og:image" content="https://grooai.dev/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="GrooAI (그루에이아이). 생성형 AI·LLM 실무 교육과 업무 자동화, 그리고 데이터와 문서 위에 세운 실용 AI 소프트웨어를 만듭니다." />
 <meta property="og:locale" content="en_US" />
-<meta property="og:locale:alternate" content="ko_KR" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="GrooAI — 생성형 AI·LLM 실무 교육과 업무 자동화, 그리고 데이터와 문서 위에 세운 실용 AI 소프트웨어를 만듭니다." />
+<meta name="twitter:description" content="생성형 AI·LLM 실무 교육과 업무 자동화, 그리고 데이터와 문서 위에 세운 실용 AI 소프트웨어를 만듭니다. GrooAI (그루에이아이) is an independent AI studio in Daejeon, South Korea." />
+<meta name="twitter:image" content="https://grooai.dev/og.png" />
+<meta name="twitter:image:alt" content="GrooAI (그루에이아이). 생성형 AI·LLM 실무 교육과 업무 자동화, 그리고 데이터와 문서 위에 세운 실용 AI 소프트웨어를 만듭니다." />
 <meta name="theme-color" content="#0d1b2a" />
 <style>
   :root{
@@ -24,8 +31,9 @@
     --paper-2:#f6f8fa;
     --line:#e3e8ee;
     --body:#41505f;
-    --muted:#6b7b8c;
+    --muted:#5e6c7b;
     --accent:#0f9d76;
+    --accent-text:#0c7a58;
     --accent-soft:#6ee7b7;
     --accent-wash:#e7f7f1;
     --radius:16px;
@@ -45,7 +53,7 @@
     word-break:keep-all;
   }
   h1,h2,h3{color:var(--ink);line-height:1.18;letter-spacing:-0.02em;margin:0}
-  a{color:var(--accent);text-decoration:none}
+  a{color:var(--accent-text);text-decoration:none}
   a:hover{text-decoration:underline}
   .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
   .skip{position:absolute;left:-9999px}
@@ -59,11 +67,13 @@
     backdrop-filter:blur(10px);
     border-bottom:1px solid rgba(255,255,255,.08);
   }
-  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;letter-spacing:-0.01em}
+  .nav{display:flex;align-items:center;height:64px;gap:12px;min-width:0}
+  .brand{display:flex;align-items:center;gap:10px;min-width:0;color:#fff;font-weight:700;letter-spacing:-0.01em}
   .brand:hover{text-decoration:none}
   .mark{width:30px;height:30px;flex:0 0 30px}
+  .brand span{min-width:0}
   .brand small{display:block;font-size:11px;font-weight:500;color:#9db0c2;letter-spacing:.02em}
+  .nav-menu{margin-left:auto}
   .nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;align-items:center}
   .nav ul a{color:#c9d6e2;font-size:14.5px;font-weight:500}
   .nav ul a:hover{color:#fff;text-decoration:none}
@@ -72,8 +82,56 @@
     font-weight:700;font-size:14px;
   }
   .nav .cta:hover{background:var(--accent-soft);text-decoration:none}
+  .nav-toggle{
+    display:none;
+    position:relative;
+    align-items:center;
+    justify-content:center;
+    width:42px;
+    height:42px;
+    flex:0 0 42px;
+    margin-left:auto;
+    padding:0;
+    border-radius:10px;
+    border:1px solid rgba(255,255,255,.28);
+    background:transparent;
+    color:#eaf3f9;
+    cursor:pointer;
+  }
+  .nav-toggle:hover{border-color:rgba(255,255,255,.6)}
+  .nav-toggle-label{
+    position:absolute;
+    width:1px;height:1px;
+    padding:0;margin:-1px;
+    overflow:hidden;
+    clip:rect(0 0 0 0);
+    white-space:nowrap;
+    border:0;
+  }
+  .nav-toggle-close{display:none}
+  .nav.is-open .nav-toggle-open{display:none}
+  .nav.is-open .nav-toggle-close{display:block}
   @media (max-width:760px){
-    .nav ul li:not(:last-child){display:none}
+    .nav{gap:0}
+    .nav-toggle{display:inline-flex}
+    .nav-menu{position:absolute;inset:0;margin:0;pointer-events:none}
+    .nav ul{pointer-events:auto;
+      display:none;
+      position:absolute;
+      z-index:2;
+      top:100%;
+      left:0;right:0;
+      flex-direction:column;
+      align-items:stretch;
+      gap:2px;
+      padding:8px 24px 18px;
+      background:#0d1b2a;
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+    .nav.is-open ul{display:flex}
+    .nav ul li{width:100%}
+    .nav ul a{display:flex;width:100%;padding:11px 0;font-size:16px}
+    .nav .cta{display:inline-flex;width:auto;margin-top:6px}
   }
 
   /* hero */
@@ -121,7 +179,7 @@
   .section-head{max-width:64ch;margin-bottom:40px}
   .kicker{
     font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--accent);margin:0 0 12px;
+    color:var(--accent-text);margin:0 0 12px;
   }
   .section-head h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:14px}
   .section-head p{margin:0;font-size:1.02rem}
@@ -130,6 +188,7 @@
   /* about */
   .about{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .about-grid{display:grid;grid-template-columns:1.35fr .95fr;gap:52px;align-items:start}
+  .about-grid > *{min-width:0}
   @media (max-width:860px){.about-grid{grid-template-columns:1fr;gap:32px}}
   .about p{margin:0 0 16px}
   .card-facts{
@@ -139,10 +198,11 @@
   .card-facts h3{font-size:15px;margin-bottom:16px;letter-spacing:0}
   dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 16px;font-size:14.5px}
   dt{color:var(--muted)}
-  dd{margin:0;color:var(--ink-2);font-weight:600}
+  dd{margin:0;min-width:0;color:var(--ink-2);font-weight:600;overflow-wrap:anywhere}
 
   /* services */
   .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .grid-3 > *{min-width:0}
   @media (max-width:900px){.grid-3{grid-template-columns:1fr}}
   .service{
     background:#fff;border:1px solid var(--line);border-radius:var(--radius);
@@ -151,7 +211,7 @@
   }
   .service:hover{border-color:#bfe9d9;box-shadow:0 12px 30px rgba(13,27,42,.07);transform:translateY(-2px)}
   .service .num{
-    width:34px;height:34px;border-radius:10px;background:var(--accent-wash);color:var(--accent);
+    width:34px;height:34px;border-radius:10px;background:var(--accent-wash);color:var(--accent-text);
     display:grid;place-items:center;font-weight:800;font-size:14px;
   }
   .service h3{font-size:1.14rem}
@@ -185,25 +245,30 @@
     display:grid;grid-template-columns:1.1fr .9fr;gap:40px;
     border:1px solid var(--line);border-radius:22px;padding:40px;background:var(--paper-2);
   }
+  .contact-box > *{min-width:0}
   @media (max-width:860px){.contact-box{grid-template-columns:1fr;padding:28px}}
   .contact-box h2{font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:12px}
   .mail{
-    display:inline-flex;align-items:center;gap:10px;margin-top:20px;
+    display:inline-flex;align-items:center;gap:10px;max-width:100%;margin-top:20px;
     font-size:clamp(1.02rem,2vw,1.22rem);font-weight:700;color:var(--ink);
-    border-bottom:2px solid var(--accent-soft);padding-bottom:4px;
+    border-bottom:2px solid var(--accent-soft);padding-bottom:4px;overflow-wrap:anywhere;
   }
-  .mail:hover{text-decoration:none;color:var(--accent)}
+  .mail:hover{text-decoration:none;color:var(--accent-text)}
   .contact-list{list-style:none;margin:0;padding:0;font-size:.95rem}
-  .contact-list li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:14px}
+  .contact-list li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;min-width:0}
   .contact-list li:last-child{border-bottom:0}
-  .contact-list span:first-child{color:var(--muted);min-width:82px;font-size:.86rem;text-transform:uppercase;letter-spacing:.06em;padding-top:2px}
-  .contact-list span:last-child{color:var(--ink-2);font-weight:600}
+  .contact-list li > span:first-child{color:var(--muted);min-width:82px;font-size:.86rem;text-transform:uppercase;letter-spacing:.06em;padding-top:2px}
+  .contact-list li > span:last-child{min-width:0;color:var(--ink-2);font-weight:600;overflow-wrap:anywhere}
 
   footer{background:var(--ink);color:#93a7b8;padding:34px 0;font-size:13.5px}
   .foot{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}
   .foot .legal{display:flex;flex-wrap:wrap;gap:8px 18px}
   .foot a{color:#c9d6e2}
   .foot strong{color:#dbe6ef}
+  @media (prefers-reduced-motion: reduce){
+    .btn,.service{transition:none}
+    .btn:hover,.service:hover{transform:none}
+  }
 </style>
 </head>
 <body>
@@ -217,10 +282,24 @@
         <path d="M20 44V20h12a8 8 0 0 1 0 16h-4" fill="none" stroke="#6ee7b7" stroke-width="5" stroke-linecap="round"/>
         <circle cx="44" cy="42" r="4" fill="#6ee7b7"/>
       </svg>
-      <span>GrooAI<small>그루에이아이</small></span>
+      <span>GrooAI<small lang="ko">그루에이아이</small></span>
     </a>
-    <nav aria-label="Main">
-      <ul>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-list">
+      <svg class="nav-toggle-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <g class="nav-toggle-open" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M4 7h16"/>
+          <path d="M4 12h16"/>
+          <path d="M4 17h16"/>
+        </g>
+        <g class="nav-toggle-close" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M6 6l12 12"/>
+          <path d="M18 6L6 18"/>
+        </g>
+      </svg>
+      <span class="nav-toggle-label">Menu</span>
+    </button>
+    <nav class="nav-menu" aria-label="Main">
+      <ul id="nav-list">
         <li><a href="#about">About</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#approach">How we work</a></li>
@@ -240,7 +319,7 @@
         companies. We run hands-on training on generative AI and large language models, and we
         build the automation and software that puts those ideas to work.
       </p>
-      <p class="lead-ko">
+      <p class="lead-ko" lang="ko">
         생성형 AI·LLM 실무 교육과 업무 자동화, 그리고 데이터와 문서 위에 세운 실용 AI 소프트웨어를 만듭니다.
       </p>
       <div class="actions">
@@ -275,7 +354,7 @@
           the tools on its own work, or a pipeline that removes a repetitive task from someone’s
           week. Everything we build is meant to be handed over and operated by the client’s own team.
         </p>
-        <p class="ko" style="color:var(--muted)">
+        <p class="ko" lang="ko" style="color:var(--muted)">
           그루에이아이는 송창우 대표가 운영하는 1인 AI 스튜디오입니다. 대학·기관·기업에서 생성형 AI 실무를
           가르치고, 그 현장에서 나온 문제를 자동화와 소프트웨어로 직접 만듭니다.
         </p>
@@ -283,8 +362,8 @@
       <aside class="card-facts">
         <h3>Company details</h3>
         <dl>
-          <dt>Company</dt><dd>GrooAI (그루에이아이)</dd>
-          <dt>Representative</dt><dd>Changwoo Song (송창우)</dd>
+          <dt>Company</dt><dd>GrooAI (<span lang="ko">그루에이아이</span>)</dd>
+          <dt>Representative</dt><dd>Changwoo Song (<span lang="ko">송창우</span>)</dd>
           <dt>Focus</dt><dd>AI education · automation · applied AI software</dd>
           <dt>Location</dt><dd>Daejeon, South Korea</dd>
           <dt>Founded</dt><dd>2026</dd>
@@ -300,14 +379,14 @@
         <p class="kicker">Services</p>
         <h2>Three things, done properly.</h2>
         <p>Each engagement starts from the work a team already does — and ends with something they can run themselves.</p>
-        <p class="ko">교육, 자동화, 개발. 필요한 부분만 정확하게 맡습니다.</p>
+        <p class="ko" lang="ko">교육, 자동화, 개발. 필요한 부분만 정확하게 맡습니다.</p>
       </div>
 
       <div class="grid-3">
         <article class="service">
           <div class="num" aria-hidden="true">01</div>
           <h3>AI Education &amp; Workshops</h3>
-          <p class="ko">생성형 AI·LLM 실무 교육</p>
+          <p class="ko" lang="ko">생성형 AI·LLM 실무 교육</p>
           <p>
             Instructor-led sessions for universities, public institutions and companies, built
             around the participants’ own tasks rather than a feature tour.
@@ -322,7 +401,7 @@
         <article class="service">
           <div class="num" aria-hidden="true">02</div>
           <h3>AI Automation &amp; Agents</h3>
-          <p class="ko">업무 자동화 파이프라인 · 맞춤형 에이전트</p>
+          <p class="ko" lang="ko">업무 자동화 파이프라인 · 맞춤형 에이전트</p>
           <p>
             Repetitive processes turned into reliable pipelines, and agents that handle a defined
             job with the tools and data a team already has.
@@ -337,7 +416,7 @@
         <article class="service">
           <div class="num" aria-hidden="true">03</div>
           <h3>Applied AI Software</h3>
-          <p class="ko">데이터·문서 기반 실용 AI 애플리케이션</p>
+          <p class="ko" lang="ko">데이터·문서 기반 실용 AI 애플리케이션</p>
           <p>
             Small, focused applications that make a team’s own documents and data answerable and
             usable — built to run without a large platform behind them.
@@ -363,17 +442,17 @@
         <div class="step">
           <h3>Understand the work</h3>
           <p>We start with the task as it is actually done today, including the parts that are hard to explain on paper.</p>
-          <span class="ko">현장의 실제 업무 흐름부터 확인합니다.</span>
+          <span class="ko" lang="ko">현장의 실제 업무 흐름부터 확인합니다.</span>
         </div>
         <div class="step">
           <h3>Build the smallest version</h3>
           <p>A narrow, working version goes into use early, so the team can tell us what is wrong while it still costs little to change.</p>
-          <span class="ko">작게 만들어 빨리 써 보고, 그 피드백으로 고칩니다.</span>
+          <span class="ko" lang="ko">작게 만들어 빨리 써 보고, 그 피드백으로 고칩니다.</span>
         </div>
         <div class="step">
           <h3>Hand it over</h3>
           <p>Documentation, training and a clear owner inside the team, so the result keeps working without us in the room.</p>
-          <span class="ko">문서와 교육을 남기고, 팀이 직접 운영할 수 있게 인계합니다.</span>
+          <span class="ko" lang="ko">문서와 교육을 남기고, 팀이 직접 운영할 수 있게 인계합니다.</span>
         </div>
       </div>
     </div>
@@ -389,7 +468,7 @@
             A short description of the task, the team, and the deadline is enough to start. We reply
             in English or Korean.
           </p>
-          <p style="margin:6px 0 0;color:var(--muted);font-size:.94rem">
+          <p lang="ko" style="margin:6px 0 0;color:var(--muted);font-size:.94rem">
             하시려는 일과 팀, 일정만 간단히 알려 주시면 됩니다. 한국어·영어 모두 가능합니다.
           </p>
           <a class="mail" href="mailto:changwoo.dev@gmail.com">
@@ -397,8 +476,8 @@
           </a>
         </div>
         <ul class="contact-list">
-          <li><span>Company</span><span>GrooAI (그루에이아이)</span></li>
-          <li><span>Representative</span><span>Changwoo Song (송창우)</span></li>
+          <li><span>Company</span><span>GrooAI (<span lang="ko">그루에이아이</span>)</span></li>
+          <li><span>Representative</span><span>Changwoo Song (<span lang="ko">송창우</span>)</span></li>
           <li><span>Location</span><span>361 Dosan-ro, Seo-gu, Daejeon, Republic of Korea</span></li>
           <li><span>Languages</span><span>Korean, English</span></li>
           <li><span>Business reg.</span><span>104-47-04055</span></li>
@@ -411,7 +490,7 @@
 <footer>
   <div class="wrap foot">
     <div class="legal">
-      <span>© 2026 <strong>GrooAI (그루에이아이)</strong></span>
+      <span>© 2026 <strong>GrooAI (<span lang="ko">그루에이아이</span>)</strong></span>
       <span>Business Reg. 104-47-04055</span>
       <span>Daejeon, South Korea</span>
     </div>
@@ -447,6 +526,43 @@
   "knowsLanguage": ["ko", "en"],
   "areaServed": "KR"
 }
+</script>
+<script>
+(function () {
+  var root = document.querySelector(".nav");
+  var btn = document.getElementById("nav-toggle");
+  var list = document.getElementById("nav-list");
+  var label = btn && btn.querySelector(".nav-toggle-label");
+  if (!root || !btn || !list) return;
+
+  function setOpen(open) {
+    root.classList.toggle("is-open", open);
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    if (label) label.textContent = open ? "Close" : "Menu";
+  }
+
+  btn.addEventListener("click", function () {
+    setOpen(btn.getAttribute("aria-expanded") !== "true");
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && btn.getAttribute("aria-expanded") === "true") {
+      setOpen(false);
+      btn.focus();
+    }
+  });
+
+  list.addEventListener("click", function (event) {
+    if (event.target.closest("a")) setOpen(false);
+  });
+
+  var wide = window.matchMedia("(min-width: 761px)");
+  function closeIfWide() {
+    if (wide.matches) setOpen(false);
+  }
+  if (wide.addEventListener) wide.addEventListener("change", closeIfWide);
+  else if (wide.addListener) wide.addListener(closeIfWide);
+})();
 </script>
 </body>
 </html>
