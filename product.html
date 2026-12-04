@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Platform &amp; architecture — GrooAI</title>
+<meta name="description" content="How GrooAI builds AI agents and automation: data ingestion, retrieval, an agent and tool layer with guardrails, and delivery into the tools a team already uses." />
+<link rel="canonical" href="https://grooai.dev/product.html" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1b2a'/%3E%3Cpath d='M20 44V20h12a8 8 0 0 1 0 16h-4' fill='none' stroke='%236ee7b7' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='44' cy='42' r='4' fill='%236ee7b7'/%3E%3C/svg%3E" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="GrooAI" />
+<meta property="og:title" content="GrooAI platform and architecture" />
+<meta property="og:description" content="Ingestion, retrieval, agents with tools and guardrails, and delivery — the common shape behind every GrooAI build." />
+<meta property="og:url" content="https://grooai.dev/product.html" />
+<meta name="theme-color" content="#0d1b2a" />
+<link rel="stylesheet" href="/site.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#152a3d"/>
+        <path d="M20 44V20h12a8 8 0 0 1 0 16h-4" fill="none" stroke="#6ee7b7" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="44" cy="42" r="4" fill="#6ee7b7"/>
+      </svg>
+      <span>GrooAI<small>그루에이아이</small></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/product.html" aria-current="page">Platform</a></li>
+        <li><a href="/company.html">Company</a></li>
+        <li><a href="/#services">Services</a></li>
+        <li><a class="cta" href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero short">
+    <div class="wrap">
+      <p class="eyebrow">Platform</p>
+      <h1>An agent stack you can <em>operate</em>, not just watch.</h1>
+      <p class="lead">
+        Every GrooAI build follows the same shape — bring data in, retrieve the right pieces, let an
+        agent act through tools, and put the result where the team already works. The components are
+        assembled for each project, deployed in the client's own cloud or ours, and documented.
+      </p>
+      <p class="lead-ko">
+        데이터 수집 → 검색 → 에이전트 실행 → 업무 도구 전달. 같은 구조를 고객 환경과 예산에 맞춰 조립하고,
+        운영 문서와 함께 인계합니다.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Architecture</p>
+        <h2>Five layers, each replaceable.</h2>
+        <p class="ko">다섯 계층으로 나누어, 모델이나 저장소가 바뀌어도 나머지는 그대로 씁니다.</p>
+      </div>
+
+      <div class="arch">
+        <div class="arch-row">
+          <div class="arch-label">1 · Sources</div>
+          <div class="arch-nodes"><span class="alt">PDF &amp; Office documents</span><span class="alt">Email &amp; chat history</span><span class="alt">SQL / NoSQL databases</span><span class="alt">Web pages &amp; open APIs</span><span class="alt">Cloud drives</span></div>
+        </div>
+        <div class="arch-arrow" aria-hidden="true">↓</div>
+        <div class="arch-row">
+          <div class="arch-label">2 · Ingestion</div>
+          <div class="arch-nodes"><span>Connectors</span><span>PDF parsing &amp; OCR</span><span>Table extraction</span><span>Chunking</span><span>Metadata &amp; permissions</span></div>
+        </div>
+        <div class="arch-arrow" aria-hidden="true">↓</div>
+        <div class="arch-row">
+          <div class="arch-label">3 · Retrieval</div>
+          <div class="arch-nodes"><span>Vector search</span><span>Keyword &amp; hybrid search</span><span>Re-ranking</span><span>Row-level access control</span></div>
+        </div>
+        <div class="arch-arrow" aria-hidden="true">↓</div>
+        <div class="arch-row">
+          <div class="arch-label">4 · Agent</div>
+          <div class="arch-nodes"><span>LLM reasoning</span><span>Tool calling</span><span>Prompt &amp; schema design</span><span>Guardrails</span><span>Evaluation set</span></div>
+        </div>
+        <div class="arch-arrow" aria-hidden="true">↓</div>
+        <div class="arch-row">
+          <div class="arch-label">5 · Delivery</div>
+          <div class="arch-nodes"><span class="alt">Web application</span><span class="alt">Chat assistant</span><span class="alt">Documents &amp; reports</span><span class="alt">Scheduled jobs</span><span class="alt">Webhook / API</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tight">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Capabilities</p>
+        <h2>What the pieces actually do.</h2>
+      </div>
+      <div class="grid-3">
+        <article class="feature">
+          <span class="tag">Ingestion</span>
+          <h4>Documents that keep their structure</h4>
+          <p>PDFs, HWP/Office files, scans and spreadsheets parsed with tables, headings and page references intact, so an answer can point back to the page it came from.</p>
+        </article>
+        <article class="feature">
+          <span class="tag">Retrieval</span>
+          <h4>Answers with a source</h4>
+          <p>Hybrid search over embeddings and keywords, with re-ranking, and access rules applied before the model sees anything a user is not allowed to read.</p>
+        </article>
+        <article class="feature">
+          <span class="tag">Agents</span>
+          <h4>Tools, not just text</h4>
+          <p>Agents call defined tools — read a mailbox, query a database, fill a form, post a report — with schemas and limits on what each one may do.</p>
+        </article>
+        <article class="feature">
+          <span class="tag">Guardrails</span>
+          <h4>Defined failure behaviour</h4>
+          <p>Confidence thresholds, human approval steps for irreversible actions, and a log of what the agent did and why, so an operator can review it afterwards.</p>
+        </article>
+        <article class="feature">
+          <span class="tag">Evaluation</span>
+          <h4>A test set before go-live</h4>
+          <p>A set of real questions and expected answers from the client's own material, used to compare models and prompts and to catch regressions after a change.</p>
+        </article>
+        <article class="feature">
+          <span class="tag">Operations</span>
+          <h4>Runs on a schedule, quietly</h4>
+          <p>Retries, alerting and cost monitoring, so a pipeline that runs every morning either finishes or tells someone it did not.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Technology</p>
+        <h2>Boring choices where they help.</h2>
+        <p>The stack is chosen for the client's existing environment. These are the tools we reach for first.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Layer</th><th>Typical choices</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Models</td><td>OpenAI, Anthropic Claude, Google Gemini, Azure OpenAI, and open-weight models hosted on the client's own infrastructure where data cannot leave</td></tr>
+            <tr><td>Application</td><td>Python and TypeScript; FastAPI and Node services; small React or server-rendered front ends</td></tr>
+            <tr><td>Retrieval</td><td>PostgreSQL with pgvector, or a managed vector store; BM25 keyword search alongside it</td></tr>
+            <tr><td>Orchestration</td><td>Workflow engines (n8n, cron-based workers) and explicit agent loops in code; queues for long jobs</td></tr>
+            <tr><td>Cloud</td><td>AWS, Microsoft Azure and Google Cloud, including credits-based startup environments; Docker for anything that has to move</td></tr>
+            <tr><td>Operations</td><td>GitHub Actions for CI, structured logs, cost and usage budget alerts</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tight">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Security &amp; data</p>
+        <h2>Where the data lives is part of the design.</h2>
+      </div>
+      <div class="grid-2">
+        <article class="feature">
+          <h4>Client-controlled storage</h4>
+          <p>Where possible, documents, indexes and logs stay in the client's own cloud account. We work in that account rather than copying material into ours.</p>
+        </article>
+        <article class="feature">
+          <h4>Least access</h4>
+          <p>Services get only the permissions a task needs; the retrieval layer applies the same access rules as the source system.</p>
+        </article>
+        <article class="feature">
+          <h4>No hidden reuse</h4>
+          <p>Client documents are used to build the client's index and test set, and are not published, resold or used to build products for other clients.</p>
+        </article>
+        <article class="feature">
+          <h4>Human in the loop</h4>
+          <p>Actions that cannot be undone — sending, submitting, paying, deleting — require an approval step or are left to a person by design.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Delivery</p>
+        <h2>What you get at the end.</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Working system</h3>
+          <p>Deployed where it will run, connected to real data, with the failure paths tested.</p>
+        </article>
+        <article class="card">
+          <h3>Documentation</h3>
+          <p>Architecture notes, prompts and schemas, runbook for operations, and the evaluation set.</p>
+        </article>
+        <article class="card">
+          <h3>People who can run it</h3>
+          <p>A training session and a named owner in the team, so the system outlives the engagement.</p>
+        </article>
+      </div>
+      <p style="margin-top:34px"><a href="mailto:changwoo@grooai.dev?subject=GrooAI%20platform%20inquiry">Talk to us about your case →</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h4>GrooAI (그루에이아이)</h4>
+        <p>AI agents, automation and applied AI software.</p>
+        <p>대표 송창우 (Changwoo Song)</p>
+        <p>사업자등록번호 104-47-04055</p>
+        <p>대전광역시 서구 도산로 361, 101동 1104호 (35264)</p>
+        <p><a href="mailto:changwoo@grooai.dev">changwoo@grooai.dev</a></p>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <p><a href="/product.html">Platform</a></p>
+        <p><a href="/company.html">Company</a></p>
+        <p><a href="/#services">Services</a></p>
+        <p><a href="/#contact">Contact</a></p>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <div class="legal-links">
+          <a href="/terms.html">Terms of Service</a>
+          <a href="/privacy.html">Privacy Policy</a>
+          <a href="mailto:changwoo@grooai.dev">Report an issue</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 GrooAI. All rights reserved.</span>
+      <span>Daejeon, Republic of Korea · <a href="https://grooai.dev">grooai.dev</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
