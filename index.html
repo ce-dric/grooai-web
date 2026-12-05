@@ -3,18 +3,19 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>GrooAI — AI agents, automation and applied AI software</title>
-<meta name="description" content="GrooAI (그루에이아이) is an AI engineering studio in Daejeon, South Korea. We build AI agents, workflow automation and applied AI software for universities, public institutions and companies, and teach teams to run them." />
+<title>GrooAI — AI software products for public services</title>
+<meta name="description" content="GrooAI (그루에이아이) is a software product company in Daejeon, Korea. It builds and operates proprietary AI SaaS for public-sector services. Live product: AI 민원교통정리 (Minwon Helper), which turns a resident's complaint into a structured, routable request before submission." />
 <link rel="canonical" href="https://grooai.dev/" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1b2a'/%3E%3Cpath d='M20 44V20h12a8 8 0 0 1 0 16h-4' fill='none' stroke='%236ee7b7' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='44' cy='42' r='4' fill='%236ee7b7'/%3E%3C/svg%3E" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="GrooAI" />
-<meta property="og:title" content="GrooAI — AI agents, automation and applied AI software" />
-<meta property="og:description" content="AI agents, workflow automation and applied AI software. Built and taught in Daejeon, South Korea." />
+<meta property="og:title" content="GrooAI — AI software products for public services" />
+<meta property="og:description" content="A Korean software product company building and operating its own AI SaaS. Live product: AI 민원교통정리 (Minwon Helper)." />
 <meta property="og:url" content="https://grooai.dev/" />
+<meta property="og:image" content="https://grooai.dev/assets/minwon-helper-live.png" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:locale:alternate" content="ko_KR" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#0d1b2a" />
 <link rel="alternate" hreflang="en" href="https://grooai.dev/" />
 <link rel="alternate" hreflang="ko" href="https://grooai.dev/" />
@@ -35,10 +36,10 @@
     </a>
     <nav aria-label="Main">
       <ul>
-        <li><a href="/product.html">Platform</a></li>
+        <li><a href="/product.html">Product</a></li>
+        <li><a href="/#pricing">Pricing</a></li>
         <li><a href="/company.html">Company</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a class="cta" href="#contact">Contact</a></li>
+        <li><a class="cta" href="https://minwon-helper-five.vercel.app" target="_blank" rel="noopener">Open the app</a></li>
       </ul>
     </nav>
   </div>
@@ -47,211 +48,256 @@
 <main id="main">
   <section class="hero" id="top">
     <div class="wrap">
-      <p class="eyebrow">GrooAI · AI engineering studio · Daejeon, Korea</p>
-      <h1>AI that does the <em>work</em>, not just the demo.</h1>
+      <p class="eyebrow">GrooAI · Software products · Daejeon, Korea</p>
+      <h1>A complaint, turned into a <em>clear request</em>.</h1>
       <p class="lead">
-        GrooAI builds AI agents, workflow automation and applied AI applications for universities,
-        public institutions and companies — and trains the people who will run them. Every project
-        ends with working software and a team that owns it.
+        GrooAI builds and operates its own AI software for public services. Our first product,
+        <strong>AI 민원교통정리 (Minwon Helper)</strong>, takes the resident's side of the counter:
+        it accepts a complaint said in anger or in fragments, asks only for what is missing, and
+        returns a structured, ready-to-submit draft with the responsible department attached.
       </p>
       <p class="lead-ko">
-        생성형 AI 교육과 업무 자동화, 그리고 문서·데이터 위에 세운 실용 AI 애플리케이션을 만듭니다.
-        만든 것을 직접 운영할 수 있도록 인계까지 맡습니다.
+        그루에이아이는 자체 AI 소프트웨어를 개발·운영하는 소프트웨어 기업입니다. 첫 제품 「AI 민원교통정리」는
+        거칠거나 빠진 민원을 사실 중심으로 정리해 접수 가능한 초안과 담당 부서까지 만들어 줍니다.
       </p>
       <div class="actions">
-        <a class="btn btn-primary" href="mailto:changwoo@grooai.dev?subject=GrooAI%20project%20inquiry">
-          Start a project
+        <a class="btn btn-primary" href="https://minwon-helper-five.vercel.app" target="_blank" rel="noopener">
+          Open the live product
           <span aria-hidden="true">→</span>
         </a>
-        <a class="btn btn-ghost" href="/product.html">See the platform</a>
+        <a class="btn btn-ghost" href="/product.html">How it works</a>
       </div>
+      <p class="under-note">No sign-up. Runs in the browser, in Korean.</p>
       <ul class="chips">
-        <li>AI agents &amp; tool use</li>
-        <li>Workflow automation</li>
-        <li>Retrieval over your documents</li>
-        <li>Applied AI applications</li>
-        <li>Team training</li>
+        <li>Live in production</li>
+        <li>Subscription SaaS</li>
+        <li>Built for Korean public services</li>
+        <li>Own product, own code</li>
       </ul>
     </div>
   </section>
 
-  <section id="services">
+  <section class="tight" id="live">
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker">What we build</p>
-        <h2>Three kinds of work, done properly.</h2>
-        <p>Each engagement starts from a task a team already does by hand, and finishes with something that runs without us in the room.</p>
-        <p class="ko">교육, 자동화, 애플리케이션 개발. 필요한 부분만 정확하게 맡습니다.</p>
-      </div>
-
-      <div class="grid-3">
-        <article class="card">
-          <div class="num" aria-hidden="true">01</div>
-          <h3>AI agents &amp; automation</h3>
-          <p class="ko">AI 에이전트 · 업무 자동화 파이프라인</p>
-          <p>
-            Repetitive back-office work turned into scheduled pipelines, and agents that handle a
-            defined job with the tools and data a team already has.
-          </p>
-          <ul>
-            <li>Document intake, extraction and routing</li>
-            <li>Mail, calendar and report automation</li>
-            <li>Agents connected to existing services and APIs</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <div class="num" aria-hidden="true">02</div>
-          <h3>Applied AI software</h3>
-          <p class="ko">문서·데이터 기반 실용 AI 애플리케이션</p>
-          <p>
-            Focused applications that make a team's own documents and data searchable, answerable
-            and usable — built to run on modest infrastructure.
-          </p>
-          <ul>
-            <li>Retrieval and question answering over internal documents</li>
-            <li>Internal tools for research, writing and structured data</li>
-            <li>Prototypes that go into real use, not shelf demos</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <div class="num" aria-hidden="true">03</div>
-          <h3>AI training &amp; enablement</h3>
-          <p class="ko">생성형 AI · LLM 실무 교육</p>
-          <p>
-            Instructor-led sessions for universities, public institutions and companies, built
-            around the participants' own tasks rather than a feature tour.
-          </p>
-          <ul>
-            <li>Prompt and context design for real work</li>
-            <li>LLM workflows for research, documents and knowledge work</li>
-            <li>AI-assisted development and office automation</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="band tight" id="platform">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">Platform</p>
-        <h2>One architecture, adapted to each client.</h2>
+        <p class="kicker">Live product</p>
+        <h2>AI 민원교통정리 · Minwon Helper</h2>
         <p>
-          Our projects share a common shape: bring data in, retrieve what matters, let an agent act
-          through tools, and deliver the result where the team already works. The pieces below are
-          assembled per project — not sold as a fixed package.
+          A conversational assistant that works before the complaint is ever filed. The resident
+          describes the problem in everyday language; the product extracts the facts, removes the
+          anger from the document (not from the conversation), fills the missing details with one or
+          two questions, and hands back a formal draft plus the department that fields it.
         </p>
-        <p class="ko">데이터 수집부터 검색·에이전트 실행·업무 도구 전달까지, 같은 구조를 고객 환경에 맞춰 조립합니다.</p>
+        <p class="ko">민원 접수 전, 대화로 정보를 채우고 감정을 걷어내 민원서 초안과 담당 부서를 만들어 냅니다.</p>
       </div>
 
-      <div class="arch" role="img" aria-label="Reference architecture: data sources feed ingestion, retrieval, an agent and tool layer, and delivery surfaces such as chat, reports and scheduled jobs.">
-        <div class="arch-row">
-          <div class="arch-label">Sources</div>
-          <div class="arch-nodes"><span class="alt">Documents &amp; PDFs</span><span class="alt">Email &amp; chat</span><span class="alt">Databases</span><span class="alt">Web &amp; open APIs</span></div>
-        </div>
-        <div class="arch-arrow" aria-hidden="true">↓</div>
-        <div class="arch-row">
-          <div class="arch-label">Ingestion</div>
-          <div class="arch-nodes"><span>Connectors</span><span>Parsing &amp; OCR</span><span>Chunking</span><span>Metadata</span></div>
-        </div>
-        <div class="arch-arrow" aria-hidden="true">↓</div>
-        <div class="arch-row">
-          <div class="arch-label">Retrieval</div>
-          <div class="arch-nodes"><span>Vector search</span><span>Keyword &amp; hybrid search</span><span>Access control</span></div>
-        </div>
-        <div class="arch-arrow" aria-hidden="true">↓</div>
-        <div class="arch-row">
-          <div class="arch-label">Agent layer</div>
-          <div class="arch-nodes"><span>LLM reasoning</span><span>Tool calling</span><span>Guardrails</span><span>Evaluation</span></div>
-        </div>
-        <div class="arch-arrow" aria-hidden="true">↓</div>
-        <div class="arch-row">
-          <div class="arch-label">Delivery</div>
-          <div class="arch-nodes"><span class="alt">Web app</span><span class="alt">Chat assistant</span><span class="alt">Reports</span><span class="alt">Scheduled jobs</span></div>
-        </div>
-      </div>
+      <figure class="shot">
+        <img src="/assets/minwon-helper-live.png" width="1920" height="976"
+             alt="The Minwon Helper web app: a complaint conversation on the left, and on the right the emotion-normalised draft, extracted fields and recommended department produced from it." />
+        <figcaption>
+          The live app in production, with a real complaint: conversation on the left, the cleared
+          draft and routing on the right.
+        </figcaption>
+      </figure>
 
-      <p style="margin-top:26px"><a href="/product.html">Platform and architecture in detail →</a></p>
+      <div class="actions actions-dark">
+        <a class="btn btn-primary" href="https://minwon-helper-five.vercel.app" target="_blank" rel="noopener">
+          Open the app <span aria-hidden="true">→</span>
+        </a>
+        <a class="btn btn-line" href="/product.html">Product details</a>
+        <span class="status-pill"><span class="dot" aria-hidden="true"></span> v1.0 · in production since December 2026</span>
+      </div>
     </div>
   </section>
 
-  <section id="use-cases">
+  <section id="how">
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker">Where it fits</p>
-        <h2>Work that is repetitive, document-heavy, or hard to search.</h2>
-        <p class="ko">반복되고, 문서가 많고, 찾기 어려운 업무에 먼저 씁니다.</p>
+        <p class="kicker">How the product works</p>
+        <h2>Four steps, one screen, about a minute.</h2>
+        <p class="ko">말하기 → 빠진 정보만 질문 → 사실 중심 정리 → 담당 부서 안내.</p>
       </div>
-      <div class="grid-3">
+      <div class="grid-4">
         <article class="feature">
-          <span class="tag">Back office</span>
-          <h4>Paperwork that arrives every day</h4>
-          <p>Applications, invoices and reports read, checked against rules and routed to the right person — with a human approving the exceptions.</p>
+          <span class="tag">01 · Input</span>
+          <h4>Say it however it comes out</h4>
+          <p>Typed or spoken, in Korean. Swearing, frustration and half-sentences are accepted as they are; nothing is corrected at this stage.</p>
         </article>
         <article class="feature">
-          <span class="tag">Knowledge work</span>
-          <h4>Answers buried in documents</h4>
-          <p>Internal manuals, research notes and past proposals made searchable, so a question gets an answer with its source rather than a folder to open.</p>
+          <span class="tag">02 · Clarify</span>
+          <h4>Only the missing details</h4>
+          <p>The product tracks which of the five fields are filled — type, place, time, situation, request — and asks for at most two of the gaps at once.</p>
         </article>
         <article class="feature">
-          <span class="tag">Enablement</span>
-          <h4>A team that can use AI itself</h4>
-          <p>Short, practical training built on the team's own documents and tools, followed by a small working example they keep using.</p>
+          <span class="tag">03 · Normalise</span>
+          <h4>The facts stay, the anger does not</h4>
+          <p>The draft is written as an official document. Removed expressions are shown next to the original, so the resident can see nothing was taken away but the tone.</p>
+        </article>
+        <article class="feature">
+          <span class="tag">04 · Route</span>
+          <h4>The department and its basis</h4>
+          <p>A recommended department with the office's own remit and the relevant statute, plus a plain note that the final assignment is the receiving officer's call.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="dark" id="approach">
+  <section class="band tight" id="model">
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker">How we work</p>
-        <h2>Understand, build small, hand over.</h2>
-        <p style="color:#bccbd8">Short cycles, working software, and no dependency on us afterwards.</p>
-      </div>
-      <div class="steps">
-        <div class="step">
-          <h3>Understand the work</h3>
-          <p>We start with the task as it is actually done today, including the parts that are hard to explain on paper.</p>
-          <span class="ko">현장의 실제 업무 흐름부터 확인합니다.</span>
-        </div>
-        <div class="step">
-          <h3>Build the smallest version</h3>
-          <p>A narrow, working version goes into use early, so the team can tell us what is wrong while it still costs little to change.</p>
-          <span class="ko">작게 만들어 빨리 써 보고, 그 피드백으로 고칩니다.</span>
-        </div>
-        <div class="step">
-          <h3>Hand it over</h3>
-          <p>Documentation, training and a named owner inside the team, so the result keeps working without us in the room.</p>
-          <span class="ko">문서와 교육을 남기고, 팀이 직접 운영할 수 있게 인계합니다.</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="engagements">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">Engagements</p>
-        <h2>Start small, then decide.</h2>
-        <p class="ko">작은 단위로 시작해서 결과를 보고 확장합니다.</p>
+        <p class="kicker">The business</p>
+        <h2>One product, sold as a subscription.</h2>
+        <p>
+          GrooAI's revenue comes from subscriptions to software it owns and operates — not from
+          bespoke project work. Every improvement to the dialog policy, the document format or the
+          department mapping reaches every customer at the next release.
+        </p>
+        <p class="ko">
+          매출은 자사 소프트웨어의 구독에서 나옵니다. 개선은 제품 업데이트로 모든 고객에게 함께 반영됩니다.
+        </p>
       </div>
       <div class="grid-3">
         <article class="card">
-          <h3>Workshop</h3>
-          <p>A short, hands-on training block for a team or a class, using their own material. Useful on its own, and the usual first step.</p>
+          <div class="num" aria-hidden="true">1</div>
+          <h3>Proprietary software</h3>
+          <p>The product is designed, built and run by GrooAI on its own codebase: a Next.js web application with its own conversation-state and policy engine.</p>
         </article>
         <article class="card">
-          <h3>Pilot build</h3>
-          <p>One workflow or one application, built and put into use within a few weeks, with the scope fixed before work starts.</p>
+          <div class="num" aria-hidden="true">2</div>
+          <h3>Self-serve and institutional</h3>
+          <p>Individuals and small teams start on the web app. Institutions buy seats, deployment in their own cloud, and their own department mapping.</p>
         </article>
         <article class="card">
-          <h3>Engineering support</h3>
-          <p>Ongoing help for a team that is building AI features itself: architecture, review, and hands-on implementation.</p>
+          <div class="num" aria-hidden="true">3</div>
+          <h3>Continuous releases</h3>
+          <p>Versioned releases with a changelog, a fixed evaluation set of real complaint cases, and measured before/after failures rather than average scores.</p>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Pricing</p>
+        <h2>Plans for residents, teams and institutions.</h2>
+        <p class="ko">개인·팀은 웹에서 바로, 기관은 자체 환경 배포와 사무분장 맞춤 구성으로 도입합니다.</p>
+      </div>
+
+      <div class="pricing">
+        <article class="tier">
+          <h3>Starter</h3>
+          <p class="tier-for">For individuals trying it out</p>
+          <p class="price"><span class="amount">Free</span></p>
+          <ul>
+            <li>1 workspace</li>
+            <li>Up to 30 complaints a month</li>
+            <li>Conversational intake and draft</li>
+            <li>Department recommendation</li>
+            <li>Voice input and location lookup</li>
+          </ul>
+          <a class="btn btn-line btn-block" href="https://minwon-helper-five.vercel.app" target="_blank" rel="noopener">Open the app</a>
+        </article>
+
+        <article class="tier featured">
+          <p class="badge">Most teams</p>
+          <h3>Pro</h3>
+          <p class="tier-for">For community organisations and small offices</p>
+          <p class="price"><span class="amount">₩49,000</span><span class="per">/ month, per workspace</span></p>
+          <ul>
+            <li>Unlimited complaints</li>
+            <li>Before/after comparison and copy export</li>
+            <li>Department basis and statute references</li>
+            <li>Shared templates and curated example set</li>
+            <li>Email support, one business day</li>
+          </ul>
+          <a class="btn btn-primary btn-block" href="mailto:changwoo@grooai.dev?subject=Minwon%20Helper%20Pro%20early%20access">Request early access</a>
+        </article>
+
+        <article class="tier">
+          <h3>Institution</h3>
+          <p class="tier-for">For local governments and public agencies</p>
+          <p class="price"><span class="amount">Annual</span><span class="per">quoted per institution</span></p>
+          <ul>
+            <li>Seats, roles and an institution admin</li>
+            <li>Own department mapping and statutes</li>
+            <li>Deployment in the institution's Azure tenant</li>
+            <li>Single sign-on, retention and audit settings</li>
+            <li>Onboarding, documentation, support SLA</li>
+          </ul>
+          <a class="btn btn-line btn-block" href="mailto:changwoo@grooai.dev?subject=Minwon%20Helper%20for%20our%20institution">Talk to us</a>
+        </article>
+      </div>
+
+      <p class="fineprint">
+        Early-access pricing. General availability is planned for 2027; prices and limits shown are
+        those planned at launch and may change before then. Institutions in the pilot programme use
+        the product free of charge for the pilot period, in exchange for feedback and a reference
+        case. VAT is added where applicable.
+      </p>
+    </div>
+  </section>
+
+  <section class="band tight" id="security">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Data and safety</p>
+        <h2>A complaint is personal. It is handled like it.</h2>
+      </div>
+      <div class="grid-3">
+        <article class="feature">
+          <h4>Processed, not published</h4>
+          <p>Complaint text is used to generate that user's draft and is not published, resold or used to build features for anyone else. Model inference runs on Azure OpenAI, which does not train on customer data.</p>
+        </article>
+        <article class="feature">
+          <h4>Location only when asked</h4>
+          <p>The app reads a location only when the user presses the location button; the coordinates are converted to an address and put in the input box for the user to confirm.</p>
+        </article>
+        <article class="feature">
+          <h4>The limit is stated</h4>
+          <p>The product prepares a complaint; it does not file one. Every screen says that submission happens at the institution's own channel, and that a department recommendation is a recommendation.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="roadmap">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Roadmap</p>
+        <h2>What ships next.</h2>
+        <p class="ko">아래 항목은 개발·계획 단계이며, 현재 제품에 포함되어 있지 않습니다.</p>
+      </div>
+      <ol class="roadmap">
+        <li>
+          <span class="when">Now</span>
+          <div>
+            <h4>v1.0 — web app in production</h4>
+            <p>Conversational intake, emotion normalisation, five-field structuring, department routing with legal basis, voice input and location lookup.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Next</span>
+          <div>
+            <h4>Telephone channel</h4>
+            <p>The same conversation state carried into a live voice call, so a resident who cannot use a web form can complete the same intake by phone.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Next</span>
+          <div>
+            <h4>Messaging channel</h4>
+            <p>A KakaoTalk chatbot skill so the intake runs where residents already are, within the messenger's response limits.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Later</span>
+          <div>
+            <h4>Institution workspace</h4>
+            <p>Aggregate volume by type and department, an editable department mapping, and export in the formats agencies already file in.</p>
+          </div>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -259,21 +305,21 @@
     <div class="wrap about-grid">
       <div>
         <p class="kicker">About GrooAI</p>
-        <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:18px">A small studio with an engineer's and a teacher's habits.</h2>
+        <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:18px">A product company of one, run like a product company.</h2>
         <p>
-          GrooAI was founded by <strong>Changwoo Song</strong>, an AI instructor and software
-          developer based in Daejeon. He teaches generative AI practice at universities and
-          public institutions, and builds the automation and AI applications he teaches about.
-          That loop — teaching, then shipping — is how the studio works.
+          GrooAI was founded in September 2026 by <strong>Changwoo Song</strong>, a computer-science
+          engineer in Daejeon. The company designs, builds, deploys and operates its own AI software;
+          the first product came out of the gap between what a citizen means and what a complaint form
+          can hold.
         </p>
         <p>
-          Engagements are deliberately small and concrete: a workshop that leaves a team able to
-          use the tools on its own work, or a pipeline that removes a repetitive task from
-          someone's week.
+          The product is live, the code is ours, and the same person who sets the roadmap writes the
+          policy engine behind it. That is a deliberate choice for a company this young: it keeps
+          releases weekly and the distance between a user's complaint and a fix short.
         </p>
         <p class="ko">
-          그루에이아이는 송창우 대표가 운영하는 1인 AI 스튜디오입니다. 대학·기관·기업에서 생성형 AI 실무를
-          가르치고, 그 현장에서 나온 문제를 자동화와 소프트웨어로 직접 만듭니다.
+          그루에이아이는 2026년 9월 대전에서 시작한 소프트웨어 기업입니다. 자체 제품을 직접 만들고 운영하며,
+          사용자의 문제와 개선 사이의 거리를 짧게 유지합니다.
         </p>
         <p><a href="/company.html">More about the company →</a></p>
       </div>
@@ -285,6 +331,7 @@
           <dt>Business reg.</dt><dd>104-47-04055</dd>
           <dt>Founded</dt><dd>10 September 2026</dd>
           <dt>Location</dt><dd>Seo-gu, Daejeon, Republic of Korea</dd>
+          <dt>Product</dt><dd><a href="https://minwon-helper-five.vercel.app" target="_blank" rel="noopener">AI 민원교통정리</a></dd>
           <dt>Contact</dt><dd><a href="mailto:changwoo@grooai.dev">changwoo@grooai.dev</a></dd>
         </dl>
       </aside>
@@ -296,13 +343,13 @@
       <div class="contact-box">
         <div>
           <p class="kicker">Contact</p>
-          <h2>Tell us what you are trying to do.</h2>
+          <h2>Try the product, or ask us about a pilot.</h2>
           <p style="margin:0">
-            A short description of the task, the team, and the deadline is enough to start. We reply
-            in English or Korean, usually within one business day.
+            The live app needs no account. For a subscription, an institution pilot, or a question about
+            how the product handles a particular kind of complaint, write to the address below.
           </p>
           <p style="margin:6px 0 0;color:var(--muted);font-size:.94rem">
-            하시려는 일과 팀, 일정만 간단히 알려 주시면 됩니다. 한국어·영어 모두 가능합니다.
+            앱은 회원가입 없이 바로 쓸 수 있습니다. 도입·파일럿 문의는 아래 메일로 보내 주세요.
           </p>
           <a class="mail" href="mailto:changwoo@grooai.dev">
             <span aria-hidden="true">✉</span> changwoo@grooai.dev
@@ -310,7 +357,7 @@
         </div>
         <ul class="contact-list">
           <li><span>Company</span><span>GrooAI (그루에이아이)</span></li>
-          <li><span>Representative</span><span>Changwoo Song (송창우)</span></li>
+          <li><span>Product</span><span>AI 민원교통정리</span></li>
           <li><span>Address</span><span>361 Dosan-ro, Seo-gu, Daejeon 35264, Republic of Korea</span></li>
           <li><span>Languages</span><span>Korean, English</span></li>
           <li><span>Business reg.</span><span>104-47-04055</span></li>
@@ -325,7 +372,7 @@
     <div class="foot">
       <div>
         <h4>GrooAI (그루에이아이)</h4>
-        <p>AI agents, automation and applied AI software.</p>
+        <p>AI software products for public services.</p>
         <p>대표 송창우 (Changwoo Song)</p>
         <p>사업자등록번호 104-47-04055</p>
         <p>대전광역시 서구 도산로 361 (35264)</p>
@@ -333,9 +380,9 @@
       </div>
       <div>
         <h4>Site</h4>
-        <p><a href="/product.html">Platform</a></p>
+        <p><a href="/product.html">Product</a></p>
+        <p><a href="/#pricing">Pricing</a></p>
         <p><a href="/company.html">Company</a></p>
-        <p><a href="/#services">Services</a></p>
         <p><a href="/#contact">Contact</a></p>
       </div>
       <div>
@@ -357,29 +404,31 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "GrooAI",
-  "alternateName": "그루에이아이",
-  "url": "https://grooai.dev/",
-  "email": "changwoo@grooai.dev",
-  "foundingDate": "2026-09-10",
-  "founder": {
-    "@type": "Person",
-    "name": "Changwoo Song",
-    "alternateName": "송창우",
-    "jobTitle": "Founder"
-  },
-  "description": "AI engineering studio in Daejeon, Republic of Korea, building AI agents, workflow automation, applied AI software, and training teams to run them.",
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "KR",
-    "addressRegion": "Daejeon",
-    "addressLocality": "Seo-gu",
-    "streetAddress": "361 Dosan-ro",
-    "postalCode": "35264"
-  },
-  "knowsLanguage": ["ko", "en"],
-  "areaServed": "KR"
+  "@type": "SoftwareApplication",
+  "name": "AI 민원교통정리 (Minwon Helper)",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "url": "https://minwon-helper-five.vercel.app",
+  "inLanguage": "ko",
+  "description": "A conversational assistant that turns a resident's complaint into a structured, ready-to-submit draft with the responsible department, before submission.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GrooAI",
+    "alternateName": "그루에이아이",
+    "url": "https://grooai.dev/",
+    "email": "changwoo@grooai.dev",
+    "foundingDate": "2026-09-10",
+    "founder": { "@type": "Person", "name": "Changwoo Song", "alternateName": "송창우" },
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "KR",
+      "addressRegion": "Daejeon",
+      "addressLocality": "Seo-gu",
+      "streetAddress": "361 Dosan-ro",
+      "postalCode": "35264"
+    }
+  }
 }
 </script>
 </body>

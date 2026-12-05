@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Privacy Policy — GrooAI</title>
-<meta name="description" content="How GrooAI (그루에이아이) handles personal information on grooai.dev and in client engagements." />
+<meta name="description" content="How GrooAI (그루에이아이) handles personal information in AI 민원교통정리 and on grooai.dev." />
 <link rel="canonical" href="https://grooai.dev/privacy.html" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1b2a'/%3E%3Cpath d='M20 44V20h12a8 8 0 0 1 0 16h-4' fill='none' stroke='%236ee7b7' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='44' cy='42' r='4' fill='%236ee7b7'/%3E%3C/svg%3E" />
 <meta name="theme-color" content="#0d1b2a" />
@@ -25,142 +25,172 @@
     </a>
     <nav aria-label="Main">
       <ul>
-        <li><a href="/product.html">Platform</a></li>
+        <li><a href="/product.html">Product</a></li>
+        <li><a href="/#pricing">Pricing</a></li>
         <li><a href="/company.html">Company</a></li>
-        <li><a href="/#services">Services</a></li>
-        <li><a class="cta" href="/#contact">Contact</a></li>
+        <li><a class="cta" href="https://minwon-helper-five.vercel.app" target="_blank" rel="noopener">Open the app</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<main id="main" class="legal">
-  <div class="wrap">
+<main id="main">
+  <div class="wrap legal">
     <div class="legal-body">
       <p class="kicker">Legal</p>
       <h1 style="font-size:clamp(1.9rem,4vw,2.6rem)">Privacy Policy</h1>
-      <p class="legal-meta">GrooAI (그루에이아이) · Effective 4 December 2026 · Last updated 4 December 2026</p>
+      <p class="legal-meta">GrooAI (그루에이아이) · Effective 5 December 2026 · Last updated 5 December 2026</p>
 
       <div class="legal-summary" lang="ko">
         <h2>한국어 요약 (참고용)</h2>
         <p>
-          그루에이아이는 <strong>grooai.dev</strong> 방문 자체로는 쿠키를 심거나 접속 기록을 별도로 수집하지
-          않습니다. 다만 메일로 문의하시면 보내 주신 이름·이메일 주소·문의 내용을 회신과 업무 진행을 위해서만
-          사용하고, 목적이 끝나면 지체 없이 파기합니다. 사이트는 GitHub Pages로 호스팅되어 접속 시 접속 기록이
-          GitHub에 남을 수 있습니다. 개인정보는 판매하지 않으며, 법령상 요구가 없는 한 제3자에게 제공하지
-          않습니다. 문의: <a href="mailto:changwoo@grooai.dev">changwoo@grooai.dev</a>.
+          그루에이아이는 「AI 민원교통정리」에서 개인정보를 <strong>민원서 초안을 만들기 위해서만</strong>
+          처리합니다. 입력하신 민원 내용은 모델 추론과 초안 생성에 쓰이며, AI 학습에 사용되지 않고
+          판매·공개되지 않습니다. 위치는 <strong>이용자가 위치 버튼을 눌렀을 때만</strong> 좌표를 받아 주소로
+          바꾸며, 음성은 전사 후 저장하지 않습니다. 앱은 회원가입 없이 동작하며 대화는 브라우저 세션에
+          남습니다. 아래 영문 본문이 기준이며, 삭제·열람 요청은
+          <a href="mailto:changwoo@grooai.dev">changwoo@grooai.dev</a>로 받습니다.
         </p>
       </div>
 
+      <h2>1. Who is responsible</h2>
       <p>
-        This Privacy Policy explains how <strong>GrooAI</strong> (그루에이아이, "GrooAI", "we")
-        handles personal information in connection with the website at
-        <strong>https://grooai.dev</strong> and our client engagements. GrooAI is the controller of
-        that information. Representative: Changwoo Song (송창우), Business Registration No.
-        104-47-04055, 361 Dosan-ro, Seo-gu, Daejeon 35264, Republic of Korea.
+        GrooAI (그루에이아이), represented by Changwoo Song (송창우), Business Registration No.
+        104-47-04055, 361 Dosan-ro, Seo-gu, Daejeon 35264, Republic of Korea, is the controller of
+        personal information processed through the Service. Contact:
+        <a href="mailto:changwoo@grooai.dev">changwoo@grooai.dev</a>.
       </p>
 
-      <h2>1. What we collect</h2>
-      <h3>When you visit this website</h3>
+      <h2>2. What we process</h2>
+      <table style="min-width:0">
+        <thead>
+          <tr><th>Category</th><th>What it is</th><th>Why</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Complaint content</td>
+            <td>The text you type or dictate, including where, when and what happened, and any personal details you choose to include</td>
+            <td>To run the conversation, produce the draft and recommend a department</td>
+          </tr>
+          <tr>
+            <td>Audio</td>
+            <td>The recording of what you say when you press the microphone button</td>
+            <td>To transcribe it into text; audio is not kept by the app after transcription</td>
+          </tr>
+          <tr>
+            <td>Location</td>
+            <td>Coordinates read when you press the location button, converted to a road-name address</td>
+            <td>To fill the place field for you, which you then confirm</td>
+          </tr>
+          <tr>
+            <td>Account data</td>
+            <td>Email address, name and workspace membership, on paid plans</td>
+            <td>To provide accounts, billing and support</td>
+          </tr>
+          <tr>
+            <td>Technical data</td>
+            <td>IP address, browser type, request time and error information in server logs</td>
+            <td>Security, abuse prevention, and keeping the Service working</td>
+          </tr>
+          <tr>
+            <td>Correspondence</td>
+            <td>What you write to us by email</td>
+            <td>To answer you and keep a record of the request</td>
+          </tr>
+        </tbody>
+      </table>
       <p>
-        This is a static website. We do not set cookies, do not use analytics or advertising
-        trackers, and do not build visitor profiles. The site is hosted on GitHub Pages
-        (GitHub, Inc.), which processes standard web server logs — such as IP address, browser
-        type, requested page and time — to deliver the site and protect it from abuse. We do not
-        receive or use those logs to identify visitors.
-      </p>
-      <h3>When you contact us</h3>
-      <p>If you email us, we receive what you send: your name, email address, organisation, and the content of your message and attachments.</p>
-      <h3>In client engagements</h3>
-      <p>
-        For a project we may receive business contact details (name, role, business email and phone)
-        and the documents and data needed to perform the work. Where the work involves personal
-        information of the client's users or customers, we process it only on the client's
-        documented instructions and under the terms of the applicable contract.
+        We ask you not to include information about other people unless it is necessary for the
+        complaint you are preparing.
       </p>
 
-      <h2>2. Why we use it</h2>
+      <h2>3. Why we process it, and on what basis</h2>
       <ul>
-        <li>To reply to enquiries and prepare proposals.</li>
-        <li>To provide, operate and support the services agreed with a client.</li>
-        <li>To issue invoices, keep accounting and tax records, and meet legal obligations.</li>
-        <li>To protect the website and our systems against misuse.</li>
+        <li><strong>To provide the Service</strong> — performance of the agreement with you, or steps taken at your request before entering one (complaint content, audio, location, account data).</li>
+        <li><strong>Security and reliability</strong> — our legitimate interest in preventing abuse and keeping the Service available (technical data).</li>
+        <li><strong>Legal obligations</strong> — records we must keep under Korean law, such as invoicing and tax records.</li>
+        <li><strong>Optional consent</strong> — location access and microphone access, which your browser asks for separately and which you can refuse; the Service works without them, with typed input and a typed address.</li>
       </ul>
+
+      <h2>4. Where the data goes</h2>
+      <p>The Service relies on the following processors and infrastructure. Each receives only what its task needs.</p>
+      <table style="min-width:0">
+        <thead>
+          <tr><th>Provider</th><th>Role</th><th>What it receives</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Microsoft Azure OpenAI</td><td>Language model and speech-to-text inference</td><td>Conversation text, and audio for transcription. Requests are processed in Microsoft's Azure environment; Microsoft states that customer data is not used to train or improve its models.</td></tr>
+          <tr><td>Vercel</td><td>Application hosting</td><td>Requests to the app, server logs and request metadata</td></tr>
+          <tr><td>OpenStreetMap Nominatim</td><td>Coordinates to address</td><td>Coordinates and the resulting address; no account identifier is sent</td></tr>
+          <tr><td>Payment provider</td><td>Card payments for paid plans</td><td>Payment details, handled by the provider; we receive the result and the last four digits</td></tr>
+        </tbody>
+      </table>
       <p>
-        We do not sell personal information, do not use it for advertising, and do not send
-        marketing messages without your consent (or another lawful basis).
+        These providers may process data outside the Republic of Korea, including in the United
+        States, under their own standard contractual terms. Where a transfer requires notice or
+        consent under Korean law, it is obtained before the transfer, or the transfer is made under
+        an approved mechanism.
+      </p>
+      <p>
+        We do not sell personal information. We disclose it otherwise only where the law requires it,
+        or where it is necessary to protect a person's safety or our legal rights.
       </p>
 
-      <h2>3. Legal bases</h2>
-      <p>
-        Under the Korean Personal Information Protection Act, we rely on your consent for replying
-        to an enquiry you initiated, and on the performance of a contract and our legal obligations
-        for engagement and accounting records. Where the EU or UK GDPR applies, the corresponding
-        bases are consent, contract performance, legal obligation, and our legitimate interest in
-        running and protecting our business.
-      </p>
-
-      <h2>4. Sharing and processors</h2>
-      <p>We share personal information only as far as needed, with:</p>
+      <h2>5. How long we keep it</h2>
       <ul>
-        <li><strong>Hosting:</strong> GitHub, Inc. (GitHub Pages) for this website.</li>
-        <li><strong>Email and documents:</strong> the mail and cloud productivity providers we use to correspond and store files.</li>
-        <li><strong>Cloud infrastructure:</strong> for a client project, the cloud provider and account agreed with that client.</li>
-        <li><strong>Professional advisers and authorities:</strong> where required by law or to establish or defend a legal claim.</li>
+        <li><strong>Conversations and drafts</strong> — the free web app needs no account. The conversation is held in your browser while you use it and is cleared when you start a new complaint or close the page. It is not retained in a customer database by the app.</li>
+        <li><strong>Audio</strong> — transcribed in memory; not stored by the app.</li>
+        <li><strong>Server logs</strong> — kept for a limited period for security and debugging, then deleted or aggregated.</li>
+        <li><strong>Account and billing records</strong> — for the life of the account, and afterwards for the period Korean commercial and tax law requires.</li>
+        <li><strong>Email</strong> — kept as long as needed to handle the request and keep a record of it.</li>
       </ul>
+
+      <h2>6. Your rights</h2>
       <p>
-        AI model and API providers process content only as needed to run the feature described in
-        the applicable project, under their own terms and data-protection settings chosen for that
-        project. We do not publish or resell client material.
+        Under the Personal Information Protection Act and related Korean law, you may request access
+        to your personal information, correction, deletion, suspension of processing, and an
+        explanation of how it is handled. You may also withdraw consent for optional processing, such
+        as location or microphone access, by refusing the browser prompt or changing browser
+        settings. Write to <a href="mailto:changwoo@grooai.dev">changwoo@grooai.dev</a>; we answer
+        within the period the law allows. You may also contact the Personal Information Dispute
+        Mediation Committee (kopico.go.kr) or the Personal Information Protection Commission
+        (pipc.go.kr).
       </p>
 
-      <h2>5. International transfers</h2>
+      <h2>7. Security</h2>
       <p>
-        Some providers above operate outside the Republic of Korea (for example, in the United
-        States). Where personal information is transferred abroad, we use the provider's standard
-        contractual safeguards and transfer only what the purpose requires.
+        The site is served over HTTPS. API keys are held as environment variables and are not sent to
+        the browser. Access to production systems is limited to the founder and protected by
+        multi-factor authentication. Model providers are used through their managed APIs, not by
+        sending data to an open endpoint. No system is perfectly secure, but we treat complaint
+        content as confidential material.
       </p>
 
-      <h2>6. Retention</h2>
+      <h2>8. Cookies and analytics</h2>
       <p>
-        Enquiry messages are kept for as long as needed to handle the enquiry and any follow-up,
-        and are deleted when no longer needed. Contract and accounting records are kept for the
-        period required by Korean law (generally five years for tax and commercial records). Project
-        materials are returned or deleted at the end of an engagement as agreed in the contract.
-      </p>
-
-      <h2>7. Your rights</h2>
-      <p>
-        You may ask to see, correct, delete or restrict the use of personal information we hold
-        about you, and may object to processing or withdraw consent. Write to
-        <a href="mailto:changwoo@grooai.dev">changwoo@grooai.dev</a>; we answer within the period
-        required by law. You may also complain to the Korean Personal Information Protection
-        Commission (<a href="https://www.pipc.go.kr" rel="noopener">pipc.go.kr</a>) or, where GDPR
-        applies, to your local supervisory authority.
-      </p>
-
-      <h2>8. Security</h2>
-      <p>
-        Access to client systems and data is limited to what a task needs. The site is served over
-        HTTPS. We use access controls, kept-updated accounts, and separate credentials for client
-        environments. No system is perfectly secure, but we treat client material as confidential
-        by default.
+        The app uses no advertising or cross-site tracking cookies. It stores what it needs to keep
+        your session working. If we introduce analytics, this page will describe it first, and any
+        non-essential cookie will be off until you agree to it.
       </p>
 
       <h2>9. Children</h2>
       <p>
-        This website and our services are intended for organisations and adults. We do not
-        knowingly collect personal information from children under 14.
+        The Service is not directed to children under 14. Where a complaint concerns a child, the
+        adult preparing the complaint enters the information.
       </p>
 
-      <h2>10. Changes and contact</h2>
+      <h2>10. Changes</h2>
       <p>
-        We may update this policy; the current version is always on this page with its effective
-        date. For any privacy question or request:
+        We may update this policy. The current version is published here with its effective date, and
+        a material change is announced on this page and, for account holders, by email before it
+        takes effect.
       </p>
+
+      <h2>11. Contact</h2>
       <p>
-        Privacy contact: Changwoo Song (송창우), GrooAI · 361 Dosan-ro, Seo-gu, Daejeon 35264,
-        Republic of Korea · <a href="mailto:changwoo@grooai.dev">changwoo@grooai.dev</a>
+        GrooAI (그루에이아이) · Representative: Changwoo Song (송창우) · Business Registration No.
+        104-47-04055 · 361 Dosan-ro, Seo-gu, Daejeon 35264, Republic of Korea ·
+        <a href="mailto:changwoo@grooai.dev">changwoo@grooai.dev</a>
       </p>
 
       <p style="margin-top:34px"><a href="/terms.html">Terms of Service →</a> · <a href="/">Back to home</a></p>
@@ -173,7 +203,7 @@
     <div class="foot">
       <div>
         <h4>GrooAI (그루에이아이)</h4>
-        <p>AI agents, automation and applied AI software.</p>
+        <p>AI software products for public services.</p>
         <p>대표 송창우 (Changwoo Song)</p>
         <p>사업자등록번호 104-47-04055</p>
         <p>대전광역시 서구 도산로 361 (35264)</p>
@@ -181,9 +211,9 @@
       </div>
       <div>
         <h4>Site</h4>
-        <p><a href="/product.html">Platform</a></p>
+        <p><a href="/product.html">Product</a></p>
+        <p><a href="/#pricing">Pricing</a></p>
         <p><a href="/company.html">Company</a></p>
-        <p><a href="/#services">Services</a></p>
         <p><a href="/#contact">Contact</a></p>
       </div>
       <div>
