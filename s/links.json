@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "links": {
+    "siru": {
+      "url": "https://cake-boutique-siru-status.azure-skunk-1558.chatgpt.site/lotte-live/7f3ad11bd6c887c8490e",
+      "title": "오늘의 성심당 롯데점 · 제품별 판매 현황",
+      "description": "성심당 롯데점의 오늘 제품별 판매 현황을 확인하는 화면입니다.",
+      "utm": {
+        "utm_source": "grooai.dev",
+        "utm_medium": "shortlink",
+        "utm_campaign": "siru"
+      },
+      "created": "2026-12-25"
+    }
+  }
+}
